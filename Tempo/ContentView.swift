@@ -20,7 +20,7 @@ struct ContentView: View {
                         .padding(8)
                         .background(Color.orange)
                         .cornerRadius(10)
-                    Text("Airplane Mode")
+                    Text("Modo Aviao")
                     Spacer()
                     Toggle("",isOn: $isAirplaneOn)
                         .labelsHidden()
@@ -34,12 +34,13 @@ struct ContentView: View {
                         .cornerRadius(10)
                     Text("Wi-Fi")
                     Spacer()
-                    Text("Any mi Amora").font(.callout).foregroundColor(.gray)
+                    Text("NovaBeer").font(.callout).foregroundColor(.gray)
                     Image(systemName:"chevron.right" ).foregroundColor(.gray)
                 }
                 // Bluetooth
                 HStack{
-                    Image(systemName: "wifi")
+                    Image(systemName: "airplay.audio")
+                        .colorInvert()
                         .padding(8)
                         .background(Color.blue)
                         .cornerRadius(10)
@@ -50,7 +51,7 @@ struct ContentView: View {
                 }
                 // Celular
                 HStack{
-                    Image(systemName: "flame")
+                    Image(systemName: "antenna.radiowaves.left.and.right")
                         .colorInvert()
                         .padding(8)
                         .background(Color.green)
@@ -61,7 +62,7 @@ struct ContentView: View {
                 }
                 // Acesso Pessoal
                 HStack{
-                    Image(systemName: "flame")
+                    Image(systemName: "personalhotspot")
                         .colorInvert()
                         .padding(8)
                         .background(Color.green)
@@ -72,7 +73,7 @@ struct ContentView: View {
                 }
                 // Bateria
                 HStack{
-                    Image(systemName: "flame")
+                    Image(systemName: "battery.100percent")
                         .colorInvert()
                         .padding(8)
                         .background(Color.green)
@@ -85,7 +86,7 @@ struct ContentView: View {
             Section{
                 // Settings
                 HStack{
-                    Image(systemName: "flame")
+                    Image(systemName: "gearshape")
                         .colorInvert()
                         .padding(8)
                         .background(Color.gray)
@@ -107,7 +108,7 @@ struct ContentView: View {
                 }
                 // Busca
                 HStack{
-                    Image(systemName: "flame")
+                    Image(systemName: "magnifyingglass")
                         .colorInvert()
                         .padding(8)
                         .background(Color.gray)
